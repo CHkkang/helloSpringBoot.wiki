@@ -1,0 +1,24 @@
+Welcome to the helloSpringBoot wiki!
+
+## 처음 테이블이 생성된 모습
+![table](https://user-images.githubusercontent.com/52271770/85229112-ee697d80-b422-11ea-958c-2a05c3f2a8de.png)
+<br><br>
+## API method
+1. Create/Add(Post) : create new product
+![post](https://user-images.githubusercontent.com/52271770/85229139-1fe24900-b423-11ea-89c5-f813215f685e.png)
+
+2. Retrieve/Get (Get): <br>
+   Get full list of products :
+![getFullList](https://user-images.githubusercontent.com/52271770/85229166-56b85f00-b423-11ea-9217-50ff439ac572.png)
+   Get details of products with id = N :
+![getDetial](https://user-images.githubusercontent.com/52271770/85229177-63d54e00-b423-11ea-8a40-c0be10f9e626.png)
+   Fetch all products of a category :
+![fetchAllProducts](https://user-images.githubusercontent.com/52271770/85229202-73549700-b423-11ea-92bf-3deb37c9f517.png)
+3. Update(PUT) : modify values of product with id = N 
+![PUT](https://user-images.githubusercontent.com/52271770/85229228-823b4980-b423-11ea-95af-263b03731547.png)
+4. Delete (DELETE) : delete product with id = N
+![DELETE](https://user-images.githubusercontent.com/52271770/85229238-8ff0cf00-b423-11ea-931d-aeed267245bf.png)
+
+
+
+
