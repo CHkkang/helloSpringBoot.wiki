@@ -19,6 +19,7 @@ Welcome to the helloSpringBoot wiki!
 4. Delete (DELETE) : delete product with id = N
 ![DELETE](https://user-images.githubusercontent.com/52271770/85229238-8ff0cf00-b423-11ea-931d-aeed267245bf.png)
 
-
+## Spring Boot의 actuator를 활용하여 Products Rest API에 대한 URL Mapping 정보를 캡쳐해서 보여라.
+![actuator](https://user-images.githubusercontent.com/52271770/85229643-f2e36580-b425-11ea-9017-bd530c0caf5d.png)
 
 
