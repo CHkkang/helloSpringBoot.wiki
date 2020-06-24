@@ -20,7 +20,7 @@ JSON형태로 Body에 담아 요청 -> Body 데이터를 데이터베이스에 �
 <br><br>
 3. Update(PUT) : modify values of product with id = N 
 ![PUT](https://user-images.githubusercontent.com/52271770/85229228-823b4980-b423-11ea-95af-263b03731547.png)
-url에 아이다값을 넣어주고 JSON형태로 Body에 담아 요청 -> Body 데이터를 데이터베이스에 수정(url에 1번을 넣어줬기때문에 MacBook 정보에서 BossMonster로 수정됨)
+url에 ID값을 넣어주고 JSON형태로 Body에 담아 요청 -> Body 데이터를 데이터베이스에 수정(url에 1번을 넣어줬기때문에 1번 정보인 MacBook 데이터에서 BossMonster 데이터로 수정됨)
 <br><br>
 4. Delete (DELETE) : delete product with id = N
 ![DELETE](https://user-images.githubusercontent.com/52271770/85229238-8ff0cf00-b423-11ea-931d-aeed267245bf.png)
