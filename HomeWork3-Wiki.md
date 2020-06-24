@@ -20,7 +20,7 @@ Welcome to the helloSpringBoot wiki!
 ![DELETE](https://user-images.githubusercontent.com/52271770/85229238-8ff0cf00-b423-11ea-931d-aeed267245bf.png)
 
 ## Spring Boot의 actuator를 활용하여 Products Rest API에 대한 URL Mapping 정보를 캡쳐해서 보여라.
-![actuator](https://user-images.githubusercontent.com/52271770/85229643-f2e36580-b425-11ea-9017-bd530c0caf5d.png)
+![actuator](https://user-images.githubusercontent.com/52271770/85584776-6aa9ce00-b67a-11ea-964f-dff938096f8e.png)
 ![health](https://user-images.githubusercontent.com/52271770/85276220-6c2d9780-b4bc-11ea-9b3c-1e045bd0f58f.png)
 ![info](https://user-images.githubusercontent.com/52271770/85276244-7485d280-b4bc-11ea-851a-608d0450e392.png)
 
