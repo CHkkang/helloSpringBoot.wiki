@@ -24,7 +24,7 @@ url에 ID값을 넣어주고 JSON형태로 Body에 담아 요청 -> Body 데이�
 <br><br>
 4. Delete (DELETE) : delete product with id = N
 ![DELETE](https://user-images.githubusercontent.com/52271770/85229238-8ff0cf00-b423-11ea-931d-aeed267245bf.png)
-정상 삭제 시 204 NO CONTENT가 호출되게 설정해놨기 때문에 204 NO CONTENT가 호출되어서 ID : 11 데이터가 정상 삭제 되었음을 알 수있음
+정상 삭제 시 204 NO CONTENT가 호출되게 설정해놨기 때문에 204 NO CONTENT가 호출되어서 (ID : 11) 데이터가 정상 삭제 되었음을 알 수있음
 <br><br>
 <br><br>
 ## Spring Boot의 actuator를 활용하여 Products Rest API에 대한 URL Mapping 정보를 캡쳐해서 보여라.
