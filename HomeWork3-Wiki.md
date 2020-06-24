@@ -6,7 +6,7 @@ Welcome to the helloSpringBoot wiki!
 ## API method
 1. Create/Add(Post) : create new product
 ![post](https://user-images.githubusercontent.com/52271770/85229139-1fe24900-b423-11ea-89c5-f813215f685e.png)
-
+_요청시 Product의 정보를 JSON형태로 Body에 담아 요청 -> Body 데이터를 데이터베이스에 생성._
 2. Retrieve/Get (Get): <br>
    Get full list of products :
 ![getFullList](https://user-images.githubusercontent.com/52271770/85229166-56b85f00-b423-11ea-9217-50ff439ac572.png)
