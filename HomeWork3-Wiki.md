@@ -6,7 +6,7 @@ Welcome to the helloSpringBoot wiki!
 ## API method
 1. Create/Add(Post) : create new product
 ![post](https://user-images.githubusercontent.com/52271770/85229139-1fe24900-b423-11ea-89c5-f813215f685e.png)
-_요청시 Product의 정보를 JSON형태로 Body에 담아 요청 -> Body 데이터를 데이터베이스에 생성._
+JSON형태로 Body에 담아 요청 -> Body 데이터를 데이터베이스에 생성(자동으로 ID할당)
 <br><br>
 2. Retrieve/Get (Get): <br>
    Get full list of products :
@@ -15,11 +15,14 @@ _요청시 Product의 정보를 JSON형태로 Body에 담아 요청 -> Body 데�
 ![getDetial](https://user-images.githubusercontent.com/52271770/85229177-63d54e00-b423-11ea-8a40-c0be10f9e626.png)
    Fetch all products of a category :
 ![fetchAllProducts](https://user-images.githubusercontent.com/52271770/85229202-73549700-b423-11ea-92bf-3deb37c9f517.png)
+<br><br>
 3. Update(PUT) : modify values of product with id = N 
 ![PUT](https://user-images.githubusercontent.com/52271770/85229228-823b4980-b423-11ea-95af-263b03731547.png)
+<br><br>
 4. Delete (DELETE) : delete product with id = N
 ![DELETE](https://user-images.githubusercontent.com/52271770/85229238-8ff0cf00-b423-11ea-931d-aeed267245bf.png)
-
+<br><br>
+<br><br>
 ## Spring Boot의 actuator를 활용하여 Products Rest API에 대한 URL Mapping 정보를 캡쳐해서 보여라.
 ![actuator](https://user-images.githubusercontent.com/52271770/85584776-6aa9ce00-b67a-11ea-964f-dff938096f8e.png)
 ![health](https://user-images.githubusercontent.com/52271770/85276220-6c2d9780-b4bc-11ea-9b3c-1e045bd0f58f.png)
