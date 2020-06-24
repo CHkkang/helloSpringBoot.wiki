@@ -33,13 +33,14 @@ url에 ID값을 넣어주고 JSON형태로 Body에 담아 요청 -> Body 데이�
 ![info](https://user-images.githubusercontent.com/52271770/85276244-7485d280-b4bc-11ea-851a-608d0450e392.png)
 
 mappings 정보
+
 #get mapping
 ![get1](https://user-images.githubusercontent.com/52271770/85590695-954a5580-b67f-11ea-9822-1c030d06883f.png)
 ![get2](https://user-images.githubusercontent.com/52271770/85590671-911e3800-b67f-11ea-83cf-318b4941e01e.png)
 ![get3](https://user-images.githubusercontent.com/52271770/85590666-8fed0b00-b67f-11ea-8e0e-ad968d77ac0b.png)
 
 #delete mapping
-
+![delete](https://user-images.githubusercontent.com/52271770/85591328-2faa9900-b680-11ea-8255-766e5f27ac8c.png)
 #post mapping
 ![post](https://user-images.githubusercontent.com/52271770/85590812-ae530680-b67f-11ea-98ab-1abc97227fe4.png)
 #put mapping
