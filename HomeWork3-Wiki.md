@@ -11,13 +11,16 @@ JSON형태로 Body에 담아 요청 -> Body 데이터를 데이터베이스에 �
 2. Retrieve/Get (Get): <br>
    Get full list of products :
 ![getFullList](https://user-images.githubusercontent.com/52271770/85229166-56b85f00-b423-11ea-9217-50ff439ac572.png)
+<br><br>
    Get details of products with id = N :
 ![getDetial](https://user-images.githubusercontent.com/52271770/85229177-63d54e00-b423-11ea-8a40-c0be10f9e626.png)
+<br><br>
    Fetch all products of a category :
 ![fetchAllProducts](https://user-images.githubusercontent.com/52271770/85229202-73549700-b423-11ea-92bf-3deb37c9f517.png)
 <br><br>
 3. Update(PUT) : modify values of product with id = N 
 ![PUT](https://user-images.githubusercontent.com/52271770/85229228-823b4980-b423-11ea-95af-263b03731547.png)
+url에 아이다값을 넣어주고 JSON형태로 Body에 담아 요청 -> Body 데이터를 데이터베이스에 수정(url에 1번을 넣어줬기때문에 MacBook 정보에서 BossMonster로 수정됨)
 <br><br>
 4. Delete (DELETE) : delete product with id = N
 ![DELETE](https://user-images.githubusercontent.com/52271770/85229238-8ff0cf00-b423-11ea-931d-aeed267245bf.png)
