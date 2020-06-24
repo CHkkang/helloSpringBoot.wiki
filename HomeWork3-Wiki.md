@@ -39,7 +39,8 @@ mappings 정보
 ![get3](https://user-images.githubusercontent.com/52271770/85590666-8fed0b00-b67f-11ea-8e0e-ad968d77ac0b.png)
 
 #delete mapping
+
 #post mapping
-#put mapping
 ![post](https://user-images.githubusercontent.com/52271770/85590812-ae530680-b67f-11ea-98ab-1abc97227fe4.png)
+#put mapping
 ![put](https://user-images.githubusercontent.com/52271770/85590582-7cda3b00-b67f-11ea-9441-5e391f52b0c8.png)
